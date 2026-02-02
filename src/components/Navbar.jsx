@@ -14,7 +14,7 @@ const Navbar = () => {
         <nav className="navbar">
             <div className="container navbar-content">
                 <Link to="/" className="logo">
-                    Quick Max <span>Real Estate</span>
+                    Architect <span></span>
                 </Link>
 
                 <div className={`nav-links-container ${isMenuOpen ? 'open' : ''}`}>

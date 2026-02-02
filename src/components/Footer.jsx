@@ -7,8 +7,8 @@ const Footer = () => {
             <div className="container">
                 <div className="footer-content">
                     <div className="footer-brand">
-                        <h3>Quick Max <span>Real Estate</span></h3>
-                        <p>Your trusted real estate partner in Bangalore. Excellence in property solutions since 2010.</p>
+                        <h3>Architect <span></span></h3>
+                        <p>Your trusted Architect partner in Bangalore. Excellence in property solutions since 2010.</p>
                     </div>
                     <div className="footer-links">
                         <h4>Quick Links</h4>
